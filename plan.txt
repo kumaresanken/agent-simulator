@@ -1,0 +1,12 @@
+Multi-Persona Agent simulator
+
+#1 Input: Agents and Product details or topic
+#2 Round 1 - Initial agent Independent feedback
+#3 Round 2 - Peer feedback - Agents reconsideration after seeing the others feedback
+#4 Round 3 - MaxRound retry #3 Round 2 - TODO
+#5 Control the workflow using LangGraph.
+#6 Final Round - synthesized view of the discussion.
+
+TODO: 
+1. Create Agents list instead of static list - Build a product knowledge graph based on product details and relationships,
+2. Swith models
